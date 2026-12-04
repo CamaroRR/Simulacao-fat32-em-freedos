@@ -1,0 +1,10 @@
+# Cenário 1: funcionamento normal
+# Executar com: python fat32_sim.py -c 16 -t 4096 -s cenarios/cenario1_normal.txt
+criar FOTO.JPG 10000
+criar NOTAS.TXT 6000
+criar RELAT.PDF 14000
+dir
+cadeia RELAT.PDF
+fat
+mapa
+info

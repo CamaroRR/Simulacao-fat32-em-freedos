@@ -1,0 +1,26 @@
+# Cenário 3: fragmentação, entradas inválidas e disco cheio
+# Executar com: python fat32_sim.py -c 16 -t 4096 -s cenarios/cenario3_limite.txt
+passos off
+criar FOTO.JPG 10000
+criar NOTAS.TXT 6000
+criar RELAT.PDF 14000
+mapa
+passos on
+# Exclui um arquivo do meio: abre um buraco nos clusters 6 e 7
+excluir NOTAS.TXT
+dir todos
+# O novo arquivo ocupa o buraco e continua depois -> fica fragmentado
+criar VIDEO.MP4 16000
+cadeia VIDEO.MP4
+mapa
+# Situação limite: não há clusters suficientes
+criar JOGO.ZIP 30000
+# Entradas inválidas
+criar VIDEO.MP4 100
+criar NOMEMUITOLONGO.TXT 100
+criar TESTE.TXT -5
+excluir FANTASMA.TXT
+defeituoso 3
+defeituoso 15
+mapa
+info

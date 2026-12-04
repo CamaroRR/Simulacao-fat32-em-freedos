@@ -1,0 +1,12 @@
+# Cenário 2: variação de parâmetros
+# Rodar o MESMO arquivo com tamanhos de cluster diferentes e comparar o "info":
+#   python fat32_sim.py -c 256 -t 512 -s cenarios/cenario2_parametros.txt
+#   python fat32_sim.py -c 256 -t 4096 -s cenarios/cenario2_parametros.txt
+#   python fat32_sim.py -c 256 -t 32768 -s cenarios/cenario2_parametros.txt
+passos off
+criar FOTO.JPG 10000
+criar NOTAS.TXT 6000
+criar RELAT.PDF 14000
+criar LEIAME.TXT 300
+dir
+info
